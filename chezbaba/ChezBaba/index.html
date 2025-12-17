@@ -6,6 +6,7 @@
     <title>ChezBaba - Marketplace</title>
     <link rel="stylesheet" href="common.css">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="index.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
 </head>
 <body>
@@ -68,7 +69,7 @@
                         <li><a href="#pq_chezBaba">Pourquoi chez Baba?</a></li>
                         <li><a href="#outils">Outils</a></li>
                         <li><a href="#comment_vendre">Comment vendre</a></li>
-                        <li><a href="#apropos">À propos</a></li>
+                        <li><a href="apropos.html">À propos</a></li>
                     </ul>
                 </div>
             </div>
@@ -123,140 +124,514 @@
   </div>
 
 </div>
+    <main class="page">
+    <!-- ================= TOP DEALS ================= -->
+    <section class="section">
+      <header class="section-header">
+        <div>
+          <h2>Top Deals</h2>
+          <p>Score the lowest prices sur Alibaba.com</p>
+        </div>
+        <button class="section-link" data-toggle="top-deals">
+          Voir tout ➜
+        </button>
+      </header>
 
-
-
-        <!-- FRAIS SECTION -->
-        <section id="frais" class="frais section-padding">
-            <div class="container">
-                <h2 class="section-title">Simple et sécurisé</h2>
-                <p class="section-subtitle">Vendez en toute confiance avec nos outils de protection et nos frais transparents</p>
-                
-                <div class="frais-features">
-                    <div class="feature-item slide-in">
-                        <div class="feature-icon">✓</div>
-                        <h3 class="feature-title">Pas de frais mensuels</h3>
-                        <p class="feature-text">Créez votre boutique gratuitement</p>
-                    </div>
-                    <div class="feature-item slide-in">
-                        <div class="feature-icon">🔒</div>
-                        <h3 class="feature-title">Transactions sécurisées</h3>
-                        <p class="feature-text">Vos paiements protégés à chaque étape</p>
-                    </div>
-                    <div class="feature-item slide-in">
-                        <div class="feature-icon">💰</div>
-                        <h3 class="feature-title">Dépôts automatiques</h3>
-                        <p class="feature-text">Recevez vos gains rapidement</p>
-                    </div>
-                    <div class="feature-item slide-in">
-                        <div class="feature-icon">🛡️</div>
-                        <h3 class="feature-title">Protection vendeur</h3>
-                        <p class="feature-text">Nous protégeons vos transactions</p>
-                    </div>
-                </div>
-
-                <div class="frais-details">
-                    <div class="frais-card slide-in">
-                        <div class="frais-card-icon">
-                            <i class="bi bi-shop"></i>
-                        </div>
-                        <h3>Frais d'installation uniques</h3>
-                        <p>Des frais d'installation uniques peuvent être facturés lors de l'ouverture de votre boutique. Le montant s'affichera avant la finalisation.</p>
-                    </div>
-                    <div class="frais-card slide-in">
-                        <div class="frais-card-icon">
-                            <i class="bi bi-credit-card"></i>
-                        </div>
-                        <h3>6,5% de frais de transaction</h3>
-                        <p>Commission et frais de traitement de paiement de 4% + 0,30€ par vente réalisée.</p>
-                    </div>
-                    <div class="frais-card slide-in">
-                        <div class="frais-card-icon">
-                            <i class="bi bi-megaphone"></i>
-                        </div>
-                        <h3>15% publicité hors site</h3>
-                        <p>Frais appliqués uniquement sur les ventes générées par nos campagnes publicitaires externes.</p>
-                    </div>
-                </div>
+      <div class="product-row product-list"
+           data-section="top-deals"
+           data-expanded="false">
+        <!-- 10 produits Top Deals -->
+        <article class="product-card">
+          <div class="product-media">
+            <div class="product-badge product-badge--nouveau">Nouveau</div>
+            <div class="product-image">
+              <span class="image-placeholder">Starter motor</span>
             </div>
-        </section>
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Starter Motor Replacement Spare Part</h3>
 
-        <!-- POURQUOI CHEZBABA SECTION -->
-        <section id="pq_chezBaba" class="pq_chezBaba section-padding">
-            <div class="container">
-                <h2 class="section-title">Pourquoi ChezBaba?</h2>
-                <div class="pq-grid">
-                    <div class="pq-card slide-in">
-                        <div class="pq-number">1</div>
-                        <h2>Gagnez de l'argent facilement</h2>
-                        <p>ChezBaba transforme une notoriété limitée en succès commercial grâce à des outils publicitaires performants.</p>
-                    </div>
-                    <div class="pq-card slide-in">
-                        <div class="pq-number">2</div>
-                        <h2>Accélérez vos ventes</h2>
-                        <p>Faites découvrir vos produits à un large public grâce à nos solutions efficaces et boostez votre visibilité.</p>
-                    </div>
-                    <div class="pq-card slide-in">
-                        <div class="pq-number">3</div>
-                        <h2>Business protégé</h2>
-                        <p>Vendez sereinement avec des protections contre les acheteurs abusifs et des paiements sécurisés.</p>
-                    </div>
-                </div>
+            <div class="product-prices">
+              <span class="product-price-main">8 410 F CFA</span>
+              <span class="product-price-old">10 500 F CFA</span>
             </div>
-        </section>
 
-        <!-- OUTILS SECTION -->
-        <section id="outils" class="outils section-padding">
-            <div class="container">
-                <div class="outils-container">
-                    <div class="outils-content">
-                        <h2>Des outils puissants pour votre activité</h2>
-                        <p>Passez moins de temps à gérer votre boutique et plus de temps à créer.</p>
-                        <ul class="outils-features">
-                            <li>Gérez votre entreprise où que vous soyez</li>
-                            <li>Acceptez les paiements en transparence</li>
-                            <li>Analysez et optimisez votre boutique</li>
-                            <li>Boostez vos ventes avec nos outils marketing</li>
-                        </ul>
-                    </div>
-                    <div class="phone-mockup">
-                        <div class="phone">
-                            <div class="phone-screen">
-                                <div class="phone-time">4:45</div>
-                                <a href="#" class="phone-logo">Chez<span class="baba">Baba</span></a>
-                                <i class="bi bi-gear icon-settings"></i>
-                                <div style="width: 60%; height: 3px; background: var(--darkgray1); border-radius: 2px; margin-top: 50px;"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-count">(124)</span>
             </div>
-        </section>
 
-        <!-- COMMENT VENDRE SECTION -->
-        <section id="comment_vendre" class="comment_vendre section-padding">
-            <div class="container">
-                <h2 class="section-title">Comment vendre sur ChezBaba?</h2>
-                <div class="comment-grid">
-                    <div class="comment-card slide-in">
-                        <div class="comment-icon">📸</div>
-                        <h3>Photos de qualité</h3>
-                        <p>Mettez votre objet en valeur avec des photos nettes. Minimum 2 photos: vue d'ensemble et détails.</p>
-                    </div>
-                    <div class="comment-card slide-in">
-                        <div class="comment-icon">✍️</div>
-                        <h3>Annonce optimale</h3>
-                        <p>Titre concis avec mots-clés pertinents et description détaillée et transparente.</p>
-                    </div>
-                    <div class="comment-card slide-in">
-                        <div class="comment-icon">💰</div>
-                        <h3>Juste prix</h3>
-                        <p>Prix raisonnable pour vendre facilement. Achat immédiat ou format Enchères.</p>
-                    </div>
-                </div>
+            <div class="product-actions">
+              <button class="btn-cart">Panier</button>
+              <button class="btn-like" aria-label="Ajouter aux favoris">♡</button>
             </div>
-        </section>
-    </main>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <div class="product-badge product-badge--promo">Promo</div>
+            <div class="product-image product-image--pink">
+              <span class="image-placeholder">Masque facial</span>
+            </div>
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Disposable Pink Facial Mask Pack (50 pcs)</h3>
+            <div class="product-prices">
+              <span class="product-price-main">41 F CFA</span>
+              <span class="product-price-old">80 F CFA</span>
+            </div>
+            <div class="product-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-count">(89)</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart">Panier</button>
+              <button class="btn-like" aria-label="Ajouter aux favoris">♡</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <div class="product-badge product-badge--promo">Promo</div>
+            <div class="product-image">
+              <span class="image-placeholder">Pompe à carburant</span>
+            </div>
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">High-Pressure Fuel Pump Assembly</h3>
+            <div class="product-prices">
+              <span class="product-price-main">10 805 F CFA</span>
+              <span class="product-price-old">13 000 F CFA</span>
+            </div>
+            <div class="product-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-count">(63)</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart">Panier</button>
+              <button class="btn-like">♡</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <div class="product-badge product-badge--promo">Promo</div>
+            <div class="product-image">
+              <span class="image-placeholder">Freins</span>
+            </div>
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Premium Ceramic Brake Pads Set</h3>
+            <div class="product-prices">
+              <span class="product-price-main">15 200 F CFA</span>
+              <span class="product-price-old">18 000 F CFA</span>
+            </div>
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-count">(45)</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart">Panier</button>
+              <button class="btn-like">♡</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <div class="product-badge product-badge--nouveau">Nouveau</div>
+            <div class="product-image">
+              <span class="image-placeholder">Filtre à huile</span>
+            </div>
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">High Performance Oil Filter Pack</h3>
+            <div class="product-prices">
+              <span class="product-price-main">2 999 F CFA</span>
+            </div>
+            <div class="product-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-count">(30)</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart">Panier</button>
+              <button class="btn-like">♡</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <div class="product-badge product-badge--promo">-20%</div>
+            <div class="product-image">
+              <span class="image-placeholder">Ampoules LED</span>
+            </div>
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Car LED Headlight Bulbs H7</h3>
+            <div class="product-prices">
+              <span class="product-price-main">5 100 F CFA</span>
+              <span class="product-price-old">6 400 F CFA</span>
+            </div>
+            <div class="product-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-count">(52)</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart">Panier</button>
+              <button class="btn-like">♡</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <div class="product-badge product-badge--nouveau">Nouveau</div>
+            <div class="product-image">
+              <span class="image-placeholder">Clé à chocs</span>
+            </div>
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Electric Impact Wrench 12V</h3>
+            <div class="product-prices">
+              <span class="product-price-main">23 990 F CFA</span>
+            </div>
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-count">(18)</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart">Panier</button>
+              <button class="btn-like">♡</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <div class="product-badge product-badge--promo">Promo</div>
+            <div class="product-image">
+              <span class="image-placeholder">Compresseur</span>
+            </div>
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Portable Car Air Compressor</h3>
+            <div class="product-prices">
+              <span class="product-price-main">9 800 F CFA</span>
+            </div>
+            <div class="product-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-count">(40)</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart">Panier</button>
+              <button class="btn-like">♡</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <div class="product-badge product-badge--promo">-15%</div>
+            <div class="product-image">
+              <span class="image-placeholder">Batterie auto</span>
+            </div>
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Maintenance Free Car Battery 60Ah</h3>
+            <div class="product-prices">
+              <span class="product-price-main">45 300 F CFA</span>
+              <span class="product-price-old">53 500 F CFA</span>
+            </div>
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-count">(11)</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart">Panier</button>
+              <button class="btn-like">♡</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <div class="product-badge product-badge--nouveau">Nouveau</div>
+            <div class="product-image">
+              <span class="image-placeholder">Tapis de voiture</span>
+            </div>
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Universal Rubber Car Floor Mats</h3>
+            <div class="product-prices">
+              <span class="product-price-main">6 250 F CFA</span>
+            </div>
+            <div class="product-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-count">(29)</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart">Panier</button>
+              <button class="btn-like">♡</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= NEW ARRIVALS ================= -->
+    <section class="section">
+      <header class="section-header">
+        <div>
+          <h2>New Arrivals</h2>
+          <p>Stay ahead with the latest offerings</p>
+        </div>
+        <button class="section-link" data-toggle="new-arrivals">
+          Voir tout ➜
+        </button>
+      </header>
+
+      <div class="product-grid product-list"
+           data-section="new-arrivals"
+           data-expanded="false">
+        <!-- 10 produits New Arrivals -->
+        <article class="product-card">
+          <div class="product-media">
+            <div class="product-badge product-badge--nouveau">Nouveau</div>
+            <div class="product-image product-image--phone">
+              <span class="image-placeholder">Smartphone</span>
+            </div>
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">6.7&quot; 5G Smartphone 256GB Dual SIM</h3>
+            <div class="product-prices">
+              <span class="product-price-main">120 890 F CFA</span>
+            </div>
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-count">(67)</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart">Panier</button>
+              <button class="btn-like">♡</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <div class="product-badge product-badge--promo">Promo</div>
+            <div class="product-image product-image--bottles">
+              <span class="image-placeholder">Huiles</span>
+            </div>
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Organic Hair Growth Oil Set (4 x 120ml)</h3>
+            <div class="product-prices">
+              <span class="product-price-main">1 531–1 945 F CFA</span>
+            </div>
+            <div class="product-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-count">(22)</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart">Panier</button>
+              <button class="btn-like">♡</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <div class="product-badge product-badge--nouveau">Nouveau</div>
+            <div class="product-image">
+              <span class="image-placeholder">Ustensiles</span>
+            </div>
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Stainless Steel Kitchen Utensil Set (7 pcs)</h3>
+            <div class="product-prices">
+              <span class="product-price-main">88 F CFA</span>
+            </div>
+            <div class="product-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-count">(15)</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart">Panier</button>
+              <button class="btn-like">♡</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <div class="product-badge product-badge--promo">Promo</div>
+            <div class="product-image product-image--cream">
+              <span class="image-placeholder">Crème pied</span>
+            </div>
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Anti Fungal Foot Repair Cream Dead Skin Removal</h3>
+            <div class="product-prices">
+              <span class="product-price-main">287–398 F CFA</span>
+            </div>
+            <div class="product-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-count">(39)</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart">Panier</button>
+              <button class="btn-like">♡</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <div class="product-badge product-badge--nouveau">Nouveau</div>
+            <div class="product-image">
+              <span class="image-placeholder">Montre</span>
+            </div>
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Smart Watch Series 9 Bluetooth Call</h3>
+            <div class="product-prices">
+              <span class="product-price-main">32 500 F CFA</span>
+            </div>
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-count">(80)</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart">Panier</button>
+              <button class="btn-like">♡</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <div class="product-badge product-badge--promo">Promo</div>
+            <div class="product-image">
+              <span class="image-placeholder">Écouteurs</span>
+            </div>
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">True Wireless Earbuds with Case</h3>
+            <div class="product-prices">
+              <span class="product-price-main">9 999 F CFA</span>
+            </div>
+            <div class="product-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-count">(33)</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart">Panier</button>
+              <button class="btn-like">♡</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <div class="product-badge product-badge--nouveau">Nouveau</div>
+            <div class="product-image">
+              <span class="image-placeholder">Sac à main</span>
+            </div>
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Women’s Leather Handbag Crossbody</h3>
+            <div class="product-prices">
+              <span class="product-price-main">18 750 F CFA</span>
+            </div>
+            <div class="product-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-count">(19)</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart">Panier</button>
+              <button class="btn-like">♡</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <div class="product-badge product-badge--promo">Promo</div>
+            <div class="product-image">
+              <span class="image-placeholder">Chaussures</span>
+            </div>
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Breathable Running Sneakers</h3>
+            <div class="product-prices">
+              <span class="product-price-main">21 400 F CFA</span>
+            </div>
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-count">(47)</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart">Panier</button>
+              <button class="btn-like">♡</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <div class="product-badge product-badge--nouveau">Nouveau</div>
+            <div class="product-image">
+              <span class="image-placeholder">Casque</span>
+            </div>
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Gaming Headset with RGB Lights</h3>
+            <div class="product-prices">
+              <span class="product-price-main">14 250 F CFA</span>
+            </div>
+            <div class="product-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-count">(25)</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart">Panier</button>
+              <button class="btn-like">♡</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <div class="product-badge product-badge--promo">Promo</div>
+            <div class="product-image">
+              <span class="image-placeholder">Lampe LED</span>
+            </div>
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Desk LED Lamp with Wireless Charger</h3>
+            <div class="product-prices">
+              <span class="product-price-main">11 990 F CFA</span>
+            </div>
+            <div class="product-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-count">(12)</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart">Panier</button>
+              <button class="btn-like">♡</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="index.js"></script>
 
     <!-- FOOTER -->
     <footer>
@@ -294,7 +669,7 @@
                     <li><a href="#pq_chezBaba">Pourquoi ChezBaba</a></li>
                     <li><a href="#outils">Nos outils</a></li>
                     <li><a href="#comment_vendre">Comment vendre</a></li>
-                    <li><a href="#">À propos</a></li>
+                    <li><a href="apropos.html">À propos</a></li>
                     <li><a href="#">Carrières</a></li>
                 </ul>
             </div>
@@ -490,619 +865,7 @@
         </div>
     </div>
 
-    <script>
-window.addEventListener('load', () => {
-    setTimeout(() => document.getElementById('pageLoader').classList.add('hidden'), 300);
-});
-
-// ======================================
-function updateCartBadge() {
-    const cart = JSON.parse(localStorage.getItem('cart')) || [];
-    const total = cart.reduce((sum, item) => sum + parseInt(item.quantity || 1), 0);
-    document.querySelectorAll('#cartCount').forEach(b => {
-        b.textContent = total;
-        b.style.display = total > 0 ? 'flex' : 'none';
-    });
-}
-window.addEventListener('load', updateCartBadge);
-
-// ============================================
-// GESTION NAVIGATION MOBILE - UNIFIÉE
-// ============================================
-
-// Menu mobile overlay
-const mobileOverlay = document.getElementById('mobileOverlay');
-const mobileCategoryIcon = document.getElementById('mobileCategoryIcon');
-const mobileCloseBtn = document.getElementById('mobileCloseBtn');
-
-// Modals
-const modals = {
-    login: document.getElementById('loginModal'),
-    register: document.getElementById('registerModal'),
-    sellerRegister: document.getElementById('sellerRegisterModal'),
-};
-
-// Ouvrir le menu mobile
-if (mobileCategoryIcon) {
-    mobileCategoryIcon.addEventListener('click', function(e) {
-        e.preventDefault();
-        openMobileOverlay();
-    });
-}
-
-// Fermer le menu mobile
-if (mobileCloseBtn) {
-    mobileCloseBtn.addEventListener('click', function(e) {
-        e.preventDefault();
-        closeMobileOverlay();
-    });
-}
-
-// Fermer en cliquant à l'extérieur
-if (mobileOverlay) {
-    mobileOverlay.addEventListener('click', function(e) {
-        if (e.target === mobileOverlay) {
-            closeMobileOverlay();
-        }
-    });
-}
-
-// Fermer avec la touche Échap
-document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape' && mobileOverlay.classList.contains('active')) {
-        closeMobileOverlay();
-    }
-});
-
-function openMobileOverlay() {
-    if (mobileOverlay) {
-        mobileOverlay.classList.add('active');
-        document.body.style.overflow = 'hidden';
-    }
-}
-
-function closeMobileOverlay() {
-    if (mobileOverlay) {
-        mobileOverlay.classList.remove('active');
-        document.body.style.overflow = '';
-    }
-}
-
-// Navigation dans le menu mobile
-document.querySelectorAll('.mobile-nav-links a').forEach(link => {
-    link.addEventListener('click', function() {
-        closeMobileOverlay();
-    });
-});
-
-// ============================================
-// RECHERCHE MOBILE - UNIFIÉE
-// ============================================
-
-// Recherche avec l'icône mobile
-document.querySelectorAll('.search-icon-mobile').forEach(icon => {
-    icon.addEventListener('click', function(e) {
-        e.preventDefault();
-        const searchInput = this.closest('.search_input_button').querySelector('.search_input');
-        const searchTerm = searchInput.value.trim();
-        
-        if (searchTerm) {
-            window.location.href = `produits.html?search=${encodeURIComponent(searchTerm)}`;
-        } else {
-            searchInput.focus();
-        }
-    });
-});
-
-// Recherche avec le bouton (desktop)
-document.querySelectorAll('.search_button').forEach(button => {
-    button.addEventListener('click', function(e) {
-        e.preventDefault();
-        const searchInput = this.closest('.search_input_button').querySelector('.search_input');
-        const searchTerm = searchInput.value.trim();
-        
-        if (searchTerm) {
-            window.location.href = `produits.html?search=${encodeURIComponent(searchTerm)}`;
-        }
-    });
-});
-
-// Recherche avec Entrée
-document.querySelectorAll('.search_input').forEach(input => {
-    input.addEventListener('keypress', function(e) {
-        if (e.key === 'Enter') {
-            e.preventDefault();
-            const searchTerm = this.value.trim();
-            
-            if (searchTerm) {
-                window.location.href = `produits.html?search=${encodeURIComponent(searchTerm)}`;
-            }
-        }
-    });
-});
-
-// ============================================
-// MODALS - UNIFIÉES
-// ============================================
-
-function openModal(modalName) {
-    closeAllModals();
-    closeMobileOverlay();
-    if (modals[modalName]) {
-        modals[modalName].classList.add('active');
-        document.body.style.overflow = 'hidden';
-    }
-}
-
-function closeAllModals() {
-    Object.values(modals).forEach(modal => {
-        if (modal) modal.classList.remove('active');
-    });
-    document.body.style.overflow = '';
-}
-
-// Gestion des modals de connexion/inscription
-document.addEventListener('DOMContentLoaded', function() {
-    // Boutons de connexion
-    document.querySelectorAll('#loginBtn, #mobileLoginBtn').forEach(btn => {
-        if (btn) {
-            btn.addEventListener('click', function(e) {
-                e.preventDefault();
-                openModal('login');
-            });
-        }
-    });
-
-    // Boutons d'inscription
-    document.querySelectorAll('#registerBtn, #mobileRegisterBtn').forEach(btn => {
-        if (btn) {
-            btn.addEventListener('click', function(e) {
-                e.preventDefault();
-                openModal('register');
-            });
-        }
-    });
-
-    // Bouton vendre
-    const vendreBtn = document.getElementById('vendreBtn');
-    if (vendreBtn) {
-        vendreBtn.addEventListener('click', function(e) {
-            e.preventDefault();
-            openModal('sellerRegister');
-        });
-    }
-
-    // Bouton sell dans hero
-    const sellBtn = document.getElementById('sellBtn');
-    if (sellBtn) {
-        sellBtn.addEventListener('click', function(e) {
-            e.preventDefault();
-            openModal('sellerRegister');
-        });
-    }
-
-    // Bouton explore
-    const exploreBtn = document.getElementById('exploreBtn');
-    if (exploreBtn) {
-        exploreBtn.addEventListener('click', function(e) {
-            e.preventDefault();
-            window.location.href = 'categorie.html';
-        });
-    }
-});
-
-// Switches entre les modals
-document.getElementById('switchToRegister')?.addEventListener('click', (e) => {
-    e.preventDefault();
-    openModal('register');
-});
-
-document.getElementById('switchToLogin')?.addEventListener('click', (e) => {
-    e.preventDefault();
-    openModal('login');
-});
-
-document.getElementById('switchToLoginFromSeller')?.addEventListener('click', (e) => {
-    e.preventDefault();
-    openModal('login');
-});
-
-document.getElementById('registerAsSeller')?.addEventListener('click', (e) => {
-    e.preventDefault();
-    openModal('sellerRegister');
-});
-
-// Fermer les modals
-document.querySelectorAll('.modal-close').forEach(closeBtn => {
-    closeBtn.addEventListener('click', closeAllModals);
-});
-
-window.addEventListener('click', (e) => {
-    Object.values(modals).forEach(modal => {
-        if (e.target === modal) {
-            closeAllModals();
-        }
-    });
-});
-
-document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
-        closeAllModals();
-        closeMobileOverlay();
-    }
-});
-
-// ============================================
-// ANIMATIONS
-// ============================================
-
-// Animation au défilement
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-        }
-    });
-}, { threshold: 0.1 });
-
-document.querySelectorAll('.slide-in').forEach(el => {
-    observer.observe(el);
-});
-
-// Animation du logo
-document.querySelector('.logo_link')?.addEventListener('mouseenter', function() {
-    this.style.transform = 'scale(1.1) rotate(2deg)';
-});
-
-document.querySelector('.logo_link')?.addEventListener('mouseleave', function() {
-    this.style.transform = 'scale(1) rotate(0deg)';
-});
-
-// ============================================
-// GESTION DES FORMULAIRES (CONNECTÉ AU BACK-END)
-// ============================================
-
-const API_URL = "http://localhost:5000";
-
-// Fonction pour afficher les messages
-function showMessage(message, type = 'success') {
-    const messageDiv = document.createElement('div');
-    messageDiv.className = `alert-message ${type}`;
-    messageDiv.style.cssText = `
-        position: fixed;
-        top: 20px;
-        right: 20px;
-        padding: 15px 20px;
-        background: ${type === 'success' ? '#4CAF50' : '#f44336'};
-        color: white;
-        border-radius: 5px;
-        z-index: 10000;
-        animation: slideIn 0.3s ease;
-    `;
-    messageDiv.textContent = message;
-    document.body.appendChild(messageDiv);
-    
-    setTimeout(() => {
-        messageDiv.style.animation = 'slideOut 0.3s ease';
-        setTimeout(() => messageDiv.remove(), 300);
-    }, 3000);
-}
-
-// Fonction pour sauvegarder l'utilisateur connecté
-function saveUserData(token, user) {
-    localStorage.setItem('token', token);
-    localStorage.setItem('user', JSON.stringify(user));
-    updateUIForLoggedInUser(user);
-}
-
-// Fonction pour mettre à jour l'interface utilisateur
-function updateUIForLoggedInUser(user) {
-    // Mettre à jour le texte de bienvenue
-    const welcomeText = document.querySelector('.navBar_connexion_inscrption_text');
-    if (welcomeText) {
-        welcomeText.innerHTML = `
-            Bonjour <strong>${user.nom}</strong>!
-            <a href="profil-acheteur.html" class="connexion_link">Mon compte</a>
-            <a href="#" class="aide_link" id="logoutBtn">Déconnexion</a>
-        `;
-        
-        // Ajouter l'événement de déconnexion
-        document.getElementById('logoutBtn')?.addEventListener('click', (e) => {
-            e.preventDefault();
-            logout();
-        });
-    }
-}
-
-// Fonction de déconnexion
-function logout() {
-    localStorage.removeItem('token');
-    localStorage.removeItem('user');
-    showMessage('Déconnexion réussie!');
-    setTimeout(() => location.reload(), 1500);
-}
-
-// Vérifier si l'utilisateur est connecté au chargement
-window.addEventListener('DOMContentLoaded', () => {
-    const user = JSON.parse(localStorage.getItem('user'));
-    if (user) {
-        updateUIForLoggedInUser(user);
-    }
-});
-
-// ============================================
-// 1. FORMULAIRE DE CONNEXION
-// ============================================
-document.getElementById('loginForm')?.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    
-    const email = document.getElementById('loginEmail').value.trim();
-    const motdepasse = document.getElementById('loginPassword').value;
-
-    // Validation basique
-    if (!email || !motdepasse) {
-        showMessage('Veuillez remplir tous les champs', 'error');
-        return;
-    }
-
-    try {
-        const response = await fetch(`${API_URL}/auth/login`, {
-            method: 'POST',
-            headers: {
-                'Content-Type': 'application/json'
-            },
-            body: JSON.stringify({ email, motdepasse })
-        });
-
-        const data = await response.json();
-
-        if (response.ok) {
-            showMessage(`Bienvenue ${data.user.nom}!`, 'success');
-            saveUserData(data.token, data.user);
-            
-            // Fermer le modal et rediriger
-            setTimeout(() => {
-                closeAllModals();
-                // Rediriger selon le rôle
-                if (data.user.role === 'vendor') {
-                    window.location.href = 'dashboard-profil-acheteur.html';
-                } else {
-                    window.location.href = 'index.html';
-                }
-            }, 1500);
-        } else {
-            showMessage(data.error || 'Email ou mot de passe incorrect', 'error');
-        }
-    } catch (error) {
-        console.error('Erreur de connexion:', error);
-        showMessage('Impossible de se connecter au serveur', 'error');
-    }
-});
-
-// ============================================
-// 2. FORMULAIRE D'INSCRIPTION CLIENT
-// ============================================
-document.getElementById('registerForm')?.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    
-    const nom = document.getElementById('registerName').value.trim();
-    const email = document.getElementById('registerEmail').value.trim();
-    const motdepasse = document.getElementById('registerPassword').value;
-    const confirmPassword = document.getElementById('registerConfirmPassword').value;
-
-    // Validations
-    if (!nom || !email || !motdepasse || !confirmPassword) {
-        showMessage('Veuillez remplir tous les champs', 'error');
-        return;
-    }
-
-    if (motdepasse !== confirmPassword) {
-        showMessage('Les mots de passe ne correspondent pas', 'error');
-        return;
-    }
-
-    if (motdepasse.length < 6) {
-        showMessage('Le mot de passe doit contenir au moins 6 caractères', 'error');
-        return;
-    }
-
-    try {
-        const response = await fetch(`${API_URL}/auth/register`, {
-            method: 'POST',
-            headers: {
-                'Content-Type': 'application/json'
-            },
-            body: JSON.stringify({
-                nom,
-                email,
-                motdepasse,
-                role: 'client' // Role client par défaut
-            })
-        });
-
-        const data = await response.json();
-
-        if (response.ok) {
-            showMessage(`Compte créé avec succès! Bienvenue ${data.user.nom}!`, 'success');
-            saveUserData(data.token, data.user);
-            
-            // Fermer le modal et rediriger
-            setTimeout(() => {
-                closeAllModals();
-                window.location.href = 'index.html';
-            }, 1500);
-        } else {
-            showMessage(data.error || 'Erreur lors de l\'inscription', 'error');
-        }
-    } catch (error) {
-        console.error('Erreur d\'inscription:', error);
-        showMessage('Impossible de se connecter au serveur', 'error');
-    }
-});
-
-// ============================================
-// 3. FORMULAIRE D'INSCRIPTION VENDEUR
-// ============================================
-document.getElementById('sellerRegisterForm')?.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    
-    const nom = document.getElementById('sellerName').value.trim();
-    const email = document.getElementById('sellerEmail').value.trim();
-    const telephone = document.getElementById('sellerPhone').value.trim();
-    const shopName = document.getElementById('shopName').value.trim();
-    const motdepasse = document.getElementById('sellerPassword').value;
-    const confirmPassword = document.getElementById('sellerConfirmPassword').value;
-
-    // Validations
-    if (!nom || !email || !telephone || !shopName || !motdepasse || !confirmPassword) {
-        showMessage('Veuillez remplir tous les champs', 'error');
-        return;
-    }
-
-    if (motdepasse !== confirmPassword) {
-        showMessage('Les mots de passe ne correspondent pas', 'error');
-        return;
-    }
-
-    if (motdepasse.length < 6) {
-        showMessage('Le mot de passe doit contenir au moins 6 caractères', 'error');
-        return;
-    }
-
-    try {
-        // Étape 1 : Créer le compte vendeur
-        const registerResponse = await fetch(`${API_URL}/auth/register`, {
-            method: 'POST',
-            headers: {
-                'Content-Type': 'application/json'
-            },
-            body: JSON.stringify({
-                nom,
-                email,
-                motdepasse,
-                role: 'vendor' // Role vendeur
-            })
-        });
-
-        const registerData = await registerResponse.json();
-
-        if (!registerResponse.ok) {
-            showMessage(registerData.error || 'Erreur lors de l\'inscription', 'error');
-            return;
-        }
-
-        // Sauvegarder le token temporairement
-        const token = registerData.token;
-
-        // Étape 2 : Créer la boutique
-        const shopResponse = await fetch(`${API_URL}/shops/create`, {
-            method: 'POST',
-            headers: {
-                'Content-Type': 'application/json',
-                'Authorization': `Bearer ${token}`
-            },
-            body: JSON.stringify({
-                nom: shopName,
-                description: `Boutique de ${nom}`,
-                logo: 'https://via.placeholder.com/150' // Logo par défaut
-            })
-        });
-
-        const shopData = await shopResponse.json();
-
-        if (shopResponse.ok) {
-            showMessage(`Boutique "${shopName}" créée avec succès! En attente de validation.`, 'success');
-            saveUserData(token, registerData.user);
-            
-            // Fermer le modal et rediriger
-            setTimeout(() => {
-                closeAllModals();
-                window.location.href = 'dashboard-vendeur.html';
-            }, 2000);
-        } else {
-            showMessage(shopData.error || 'Compte créé mais erreur lors de la création de la boutique', 'error');
-            saveUserData(token, registerData.user);
-        }
-    } catch (error) {
-        console.error('Erreur d\'inscription vendeur:', error);
-        showMessage('Impossible de se connecter au serveur', 'error');
-    }
-});
-const slides = document.querySelectorAll(".slide");
-const pagination = document.querySelector(".pagination");
-const prev = document.getElementById("prev");
-const next = document.getElementById("next");
-const pauseBtn = document.getElementById("pause");
-
-let index = 0;
-let playing = true;
-let interval;
-
-// Create pagination bullets
-slides.forEach((_, i) => {
-  const dot = document.createElement("span");
-  dot.addEventListener("click", () => goToSlide(i));
-  pagination.appendChild(dot);
-});
-
-const bullets = pagination.querySelectorAll("span");
-
-// Display a slide
-function showSlide(i) {
-  slides.forEach(slide => slide.classList.remove("active"));
-  bullets.forEach(dot => dot.classList.remove("active"));
-
-  slides[i].classList.add("active");
-  bullets[i].classList.add("active");
-}
-
-// Go to a specific slide
-function goToSlide(i) {
-  index = i;
-  showSlide(index);
-}
-
-// Next slide
-function nextSlide() {
-  index = (index + 1) % slides.length;
-  showSlide(index);
-}
-
-// Previous slide
-function prevSlide() {
-  index = (index - 1 + slides.length) % slides.length;
-  showSlide(index);
-}
-
-// Auto play function
-function startAuto() {
-  interval = setInterval(nextSlide, 3000);
-}
-
-function stopAuto() {
-  clearInterval(interval);
-}
-
-pauseBtn.addEventListener("click", () => {
-  if (playing) {
-    stopAuto();
-    pauseBtn.textContent = "▶";
-  } else {
-    startAuto();
-    pauseBtn.textContent = "⏸";
-  }
-  playing = !playing;
-});
-
-next.addEventListener("click", nextSlide);
-prev.addEventListener("click", prevSlide);
-
-// Init
-showSlide(index);
-startAuto();
-
-
-</script>
+    <script src="script.js"></script>
 
 </body>
 </html>
